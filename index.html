@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- DEV.140 · Week 8 · Lecture 15 · START. Open script.js in VS Code and this page in Chrome. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Interactive Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Interactive Page</h1>
+  </header>
+  <main>
+    <section>
+      <p class="message">This message will change.</p>
+    </section>
+    <section>
+      <h2>Click counter</h2>
+      <p>Count: <span id="count" class="big-number">0</span></p>
+      <button id="add" type="button">Add one</button>
+      <button id="reset" type="button">Reset</button>
+    </section>
+    <section>
+  <h2>Live Nickname Preview</h2>
+  <label for="nickname">Type a nickname (max 20 chars):</label>
+  <input type="text" id="nickname" placeholder="Start typing...">
+  <p id="preview">Your nickname appears here</p>
+</section> 
+    <section>
+  <h2>Dynamic List</h2>
+  <label for="item-input">New item:</label>
+  <input type="text" id="item-input" placeholder="Type an item...">
+  <button id="add-item">Add to List</button>
+  <ul id="item-list"></ul>
+</section>
+  </main>
+  <!-- The script goes LAST: build the house first, then turn on the electricity. -->
+  <script src="script.js"></script>
+</body>
+</html>
